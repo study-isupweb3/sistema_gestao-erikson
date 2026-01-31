@@ -5,7 +5,6 @@ from fastapi import Depends, FastAPI, HTTPException, Query
 from datetime import date, datetime
 
 # Tabelas da base de dados
-
 class Usuario(SQLModel, table=True):
     id: uuid.UUID = Field(default_factory=uuid.uuid7, primary_key=True)
     username: str = Field(index=True, unique=True, nullable=False)
@@ -288,3 +287,4 @@ def transferencias_por_aluno(aluno_id: uuid.UUID, session: DBSession):
     ).all()
 
 
+# Fim de codigo

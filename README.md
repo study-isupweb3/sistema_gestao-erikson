@@ -19,5 +19,13 @@ data sao os objectos
 
 
 # Usar o GIT
+se nao tiver ainda git fazer "git init"
+- git add .
+- git commit -m "explicar o que se fez"
+- git branch -M main # so na primeira vez
+- git remote add origin https://github.com/study-isupweb3/sistema_gestao-erikson.git # na primeira vez. "sistema_gestao-erikson.git" muda para cada projecto.
+- git push -u origin main
+
+
 
 
